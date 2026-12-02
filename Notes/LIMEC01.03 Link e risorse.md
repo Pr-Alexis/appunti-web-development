@@ -1,7 +1,7 @@
 202611241111
 
 Status: complete
-Tags: [[LIMEC01 - Frontend]]
+Tags: [[LIMEC01.01 - HTML]]
 # Link e risorse
 Uno degli aspetti fondamentali del Web è la possibilità di collegare tra loro documenti e risorse. Attraverso i collegamenti ipertestuali è possibile passare da una pagina all'altra, mentre immagini e altri file permettono di arricchire il contenuto e migliorare l'esperienza dell'utente.
 
