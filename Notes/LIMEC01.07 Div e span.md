@@ -54,7 +54,6 @@ A differenza di `div`, che raggruppa blocchi di contenuto, `span` viene normalme
 
 ### Div
 Utilizzato per raggruppare elementi.
-
 ```html
 
 <div>
@@ -66,7 +65,6 @@ Utilizzato per raggruppare elementi.
 
 ### Span
 Utilizzato per raggruppare porzioni di testo.
-
 ```html
 
 <p>
@@ -84,16 +82,16 @@ Ad esempio:
 ```html
 <header>
 ```
-è preferibile a:
 
+è preferibile a:
 ```html
 <div class="header">
 ```
+
 Tuttavia, `div` e `span` rimangono strumenti fondamentali e vengono utilizzati frequentemente insieme a CSS, Tailwind e JavaScript per organizzare e personalizzare il contenuto delle pagine.
 
 ---
 ### Da ricordare
-
 
 
 

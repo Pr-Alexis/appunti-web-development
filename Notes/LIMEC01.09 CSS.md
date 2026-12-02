@@ -9,14 +9,12 @@ Tags: [[LIMEC01 - Frontend]]
 HTML definisce la struttura e il contenuto di una pagina web. CSS (Cascading Style Sheets) viene invece utilizzato per controllarne l'aspetto grafico.
 Attraverso CSS è possibile modificare colori, dimensioni, spaziature, layout e comportamento degli elementi presenti nella pagina.
 In altre parole:
-
 - HTML definisce cosa viene mostrato.
 - CSS definisce come viene mostrato.
 
 ## Perché utilizzare CSS
 Senza CSS una pagina web risulta generalmente poco accattivante e priva di una chiara organizzazione visiva.
 Grazie ai fogli di stile è possibile:
-
 - Personalizzare colori e font
 - Migliorare la leggibilità dei contenuti
 - Organizzare gli elementi nella pagina
@@ -24,20 +22,15 @@ Grazie ai fogli di stile è possibile:
 - Separare il contenuto dalla presentazione grafica
 
 ## Modalità di utilizzo
-
 CSS può essere applicato in tre modi differenti.
-### CSS Inline
 
+### CSS Inline
 Lo stile viene applicato direttamente all'interno dell'elemento HTML.
 
 ```html
 <p style="color: red;">
     Testo rosso
 </p>
-
-
-
-
 ```
 
 ### CSS Interno
@@ -61,6 +54,7 @@ Gli stili vengono salvati in un file separato.
     <link rel="stylesheet" href="style.css">
 </head>
 ```
+
 e in un altro file
 ```css
 p {
@@ -85,8 +79,6 @@ In questo esempio:
 
 ---
 ### Da ricordare
-
-
 
 
 

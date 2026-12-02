@@ -10,9 +10,7 @@ Il selettore `>` permette di selezionare esclusivamente gli elementi che sono fi
 ```css
 
 nav > a {
-
     color: blue;
-
 }
 
 ```
@@ -36,9 +34,7 @@ In questo esempio verranno selezionati solamente i tag `a` che si trovano dirett
 ```css
 
 nav > a {
-
     color: red;
-
 }
 
 ```
@@ -47,7 +43,6 @@ Verranno selezionati:
 ```html
 
 <a href="#">Home</a>
-
 <a href="#">Contatti</a>
 
 ```
@@ -56,9 +51,7 @@ Non verrà selezionato:
 ```html
 
 <div>
-
     <a href="#">Link secondario</a>
-
 </div>
 
 ```
@@ -69,9 +62,7 @@ perché il tag `a` non è figlio diretto di `nav`, ma di `div`.
 ```css
 
 nav a {
-
     color: blue;
-
 }
 
 ```
@@ -80,9 +71,7 @@ Questo selettore seleziona tutti i link contenuti all'interno di `nav`, indipend
 ```css
 
 nav > a {
-
     color: red;
-
 }
 
 ```
@@ -97,9 +86,7 @@ La pseudo-classe `:hover` viene applicata quando il puntatore del mouse passa so
 ```css
 
 button:hover {
-
     background-color: blue;
-
 }
 
 ```
@@ -110,9 +97,7 @@ Quando l'utente passa con il mouse sopra il pulsante, il colore di sfondo verrà
 ```html
 
 <button>
-
     Invia
-
 </button>
 
 ```
@@ -120,17 +105,12 @@ Quando l'utente passa con il mouse sopra il pulsante, il colore di sfondo verrà
 ```css
 
 button {
-
     background-color: navy;
-
     color: white;
-
 }
 
 button:hover {
-
     background-color: royalblue;
-
 }
 
 ```
@@ -145,15 +125,11 @@ button:hover {
 ```css
 
 a {
-
     color: blue;
-
 }
 
 a:hover {
-
     color: red;
-
 }
 
 ```
@@ -165,17 +141,12 @@ L'effetto hover viene spesso utilizzato insieme alle transizioni per rendere il 
 ```css
 
 button {
-
     background-color: navy;
-
     transition: 0.3s;
-
 }
 
 button:hover {
-
     background-color: royalblue;
-
 }
 
 ```

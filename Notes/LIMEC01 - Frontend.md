@@ -74,29 +74,22 @@ Tags: [[LIMEC01.01 - HTML]]
     - Classi
     - ID
     - Selettori combinati
+      
+- Box Model
+    - Width e height
+    - Margin
+    - Padding
+    - Border
     
 - Colori e tipografia
     - Colori
     - Font
     - Dimensioni del testo
     - Allineamento
-
-- Box Model
-    - Width e height
-    - Margin
-    - Padding
-    - Border
-      
+    
 - Gestione degli elementi
     - Block e inline
     - Display
-    
-- Posizionamento
-    - Static
-    - Relative
-    - Absolute
-    - Fixed
-    - Sticky
     
 - Flexbox
     - Container flex
@@ -121,7 +114,6 @@ Tags: [[LIMEC01.01 - HTML]]
 - Effetti e rifiniture
     - Border radius
     - Ombre
-    - Hover
     - Transition
 
 ---

@@ -46,9 +46,7 @@ Molti sviluppatori applicano questa regola a tutti gli elementi del documento:
 ```css
 
 * {
-
     box-sizing: border-box;
-
 }
 
 ```
@@ -58,7 +56,6 @@ In questo modo il calcolo delle dimensioni risulta più prevedibile e semplice d
 
 ---
 ### Da ricordare
-
 
 
 

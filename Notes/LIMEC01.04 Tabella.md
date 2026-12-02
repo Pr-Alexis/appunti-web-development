@@ -20,31 +20,18 @@ Esempio:
 ```html
 
 <table>
-
     <tr>
-
         <th>Nome</th>
-
         <th>Città</th>
-
     </tr>
-
     <tr>
-
         <td>Mario Rossi</td>
-
         <td>Milano</td>
-
     </tr>
-
     <tr>
-
         <td>Anna Bianchi</td>
-
         <td>Roma</td>
-
     </tr>
-
 </table>
 
 ```
@@ -62,7 +49,6 @@ Le celle di intestazione vengono create con il tag `th` e identificano il signif
 ```html
 
 <th>Prodotto</th>
-
 <th>Prezzo</th>
 
 ```
@@ -71,7 +57,6 @@ Le celle contenenti i dati vengono invece create con il tag `td`.
 ```html
 
 <td>Notebook</td>
-
 <td>899 €</td>
 
 ```
@@ -80,29 +65,20 @@ Una tabella tipica contiene una riga iniziale di intestazione seguita dai dati.
 ```html
 
 <table>
-
     <tr>
-
         <th>Prodotto</th>
-
         <th>Prezzo</th>
 
     </tr>
-
     <tr>
-
         <td>Mouse</td>
-
         <td>25 €</td>
-
     </tr>
-
 </table>
 
 ```
 
 ### Organizzazione avanzata
-
 HTML mette a disposizione ulteriori elementi per organizzare meglio le tabelle:
 - `thead` per l'intestazione
 - `tbody` per il corpo della tabella
@@ -112,39 +88,22 @@ Esempio:
 ```html
 
 <table>
-
     <thead>
-
         <tr>
-
             <th>Prodotto</th>
-
             <th>Prezzo</th>
-
         </tr>
-
     </thead>
-
     <tbody>
-
         <tr>
-
             <td>Mouse</td>
-
             <td>25 €</td>
-
         </tr>
-
         <tr>
-
             <td>Tastiera</td>
-
             <td>50 €</td>
-
         </tr>
-
     </tbody>
-
 </table>
 
 ```
@@ -153,11 +112,10 @@ Sebbene per tabelle semplici non siano strettamente necessari, questi elementi r
 
 ## Tabelle responsive
 Le tabelle funzionano molto bene su schermi ampi, ma possono creare problemi su smartphone e tablet quando il numero di colonne è elevato.
-
 Ad esempio:
 
-| ID | Nome | Cognome | Email | Telefono | Città |
-|----|-------|----------|--------|----------|--------|
+| ID  | Nome | Cognome | Email | Telefono | Città |
+| --- | ---- | ------- | ----- | -------- | ----- |
 
 Una tabella di questo tipo potrebbe non entrare completamente nello schermo di uno smartphone.
 Per questo motivo le applicazioni moderne adottano diverse strategie:
@@ -165,9 +123,9 @@ Per questo motivo le applicazioni moderne adottano diverse strategie:
 - riduzione del numero di colonne visualizzate
 - trasformazione della tabella in elementi adattati ai dispositivi mobili
 
-
 ---
 ### Da ricordare
+
 
 
 

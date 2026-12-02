@@ -4,7 +4,6 @@ Status: complete
 Tags: [[LIMEC01.09 CSS]]
 
 # Il Box Model
-
 Ogni elemento HTML può essere rappresentato come una scatola (box).
 Quando il browser visualizza una pagina, ogni elemento occupa uno spazio composto da più aree concentriche. Comprendere il Box Model è fondamentale per controllare dimensioni, spaziature e disposizione degli elementi nella pagina.
 
@@ -28,7 +27,6 @@ Un elemento HTML è composto da quattro parti principali:
 ```
 
 Partendo dall'interno:
-
 1. Contenuto (Content)
 2. Padding
 3. Border
@@ -37,7 +35,6 @@ Partendo dall'interno:
 ## Contenuto
 
 Il contenuto rappresenta la parte interna dell'elemento. Può contenere:
-
 - Testo
 - Immagini
 - Tabelle
@@ -62,7 +59,6 @@ div {
 ```
 
 ## Border
-
 Il border rappresenta il bordo che circonda il contenuto e il padding.
 ```css
 
@@ -78,14 +74,11 @@ div {
 - Spessore
 - Stile
 - Colore
-
 Esempio:
 ```css
 
 div {
-
-    border: 3px dashed red;
-
+    border: 3px dashed red
 }
 
 ```
@@ -102,9 +95,7 @@ Il padding definisce lo spazio tra il contenuto e il bordo.
 ```css
 
 div {
-
     padding: 20px;
-
 }
 
 ```
@@ -114,11 +105,8 @@ Esempio:
 ```css
 
 div {
-
     border: 1px solid black;
-
     padding: 20px;
-
 }
 
 ```
@@ -139,11 +127,8 @@ Il padding aumenta la distanza tra il contenuto e il bordo.
 ```css
 
 padding-top: 10px;
-
 padding-right: 20px;
-
 padding-bottom: 10px;
-
 padding-left: 20px;
 
 ```
@@ -156,10 +141,8 @@ padding: 10px 20px;
 ```
 
 ## Margin
-
 Il margin definisce lo spazio esterno all'elemento.
 Serve per separare un elemento dagli altri elementi presenti nella pagina.
-
 ```css
 
 div {
@@ -208,7 +191,6 @@ Una delle confusioni più comuni per chi inizia riguarda la differenza tra paddi
 
 ### Padding
 Aggiunge spazio all'interno dell'elemento.
-
 ```css
 
 padding: 20px;
@@ -243,7 +225,6 @@ Elemento
 ```
 
 Una regola pratica:
-
 - **Padding = spazio interno**
 - **Margin = spazio esterno**
 
@@ -277,16 +258,13 @@ Una regola pratica:
 ```
 
 L'elemento avrà:
-
 - una larghezza di 300 pixel;
 - uno spazio interno di 20 pixel;
 - un bordo di 1 pixel;
 - uno spazio esterno di 20 pixel rispetto agli altri elementi.
 
-
 ---
 ### Da ricordare
-
 
 
 

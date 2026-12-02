@@ -5,22 +5,18 @@ Tags: [[LIMEC01.01 - HTML]]
 
 # HTML semantico
 Nei primi esempi HTML è comune utilizzare molti tag `div` per organizzare il contenuto della pagina. Tuttavia, HTML mette a disposizione elementi semantici che permettono di descrivere il ruolo delle diverse sezioni di una pagina web.
-
 Utilizzare questi elementi rende il codice più leggibile, facilita la manutenzione del progetto e aiuta browser, motori di ricerca e tecnologie assistive a comprendere meglio la struttura del documento.
 
 ## Struttura tipica di una pagina
 ```html
 
 <body>
-
     <header>
         Intestazione del sito
     </header>
-
     <nav>
         Menu di navigazione
     </nav>
-
     <main>
         <section>
             <h2>Sezione</h2>
@@ -28,23 +24,19 @@ Utilizzare questi elementi rende il codice più leggibile, facilita la manutenzi
                 Contenuto dell'articolo
             </article>
         </section>
-
         <aside>
             Contenuti secondari
         </aside>
-
     </main>
     <footer>
         Piè di pagina
     </footer>
-
 </body>
 
 ```
 
 ## Header
 Il tag `header` identifica la parte introduttiva della pagina o di una sezione.
-
 Generalmente contiene:
 
 - Logo
@@ -91,6 +83,7 @@ Al suo interno troviamo le informazioni che costituiscono l'argomento principale
 </main>
 
 ```
+
 In una pagina dovrebbe essere presente un solo elemento `main`.
 
 ## Section
@@ -145,7 +138,6 @@ Un articolo dovrebbe poter essere letto e compreso anche se estratto dal contest
 
 ## Aside
 Il tag `aside` contiene contenuti secondari o complementari rispetto al contenuto principale.
-
 Può ospitare:
 - Collegamenti correlati
 - Pubblicità
@@ -169,7 +161,6 @@ Esempio:
 Il contenuto presente in un `aside` non è normalmente essenziale per comprendere l'argomento principale della pagina.
 
 ## Footer
-
 Il tag `footer` identifica il piè di pagina.
 Generalmente contiene:
 - Informazioni sull'autore
@@ -188,7 +179,6 @@ Esempio:
 Come per `header`, una pagina può contenere più elementi `footer` associati a differenti sezioni del documento.
 
 ## Quando usare i tag semantici
-
 Quando si sviluppa una pagina web è buona pratica chiedersi:
 > Qual è il ruolo di questo contenuto?
 
@@ -206,6 +196,7 @@ Ad esempio:
 <div class="header">
 
 ```
+
 perché descrive direttamente il ruolo dell'elemento all'interno della pagina.
 ```txt
 ┌───────────────────────┐
@@ -225,7 +216,6 @@ perché descrive direttamente il ruolo dell'elemento all'interno della pagina.
 
 ---
 ### Da ricordare
-
 
 
 

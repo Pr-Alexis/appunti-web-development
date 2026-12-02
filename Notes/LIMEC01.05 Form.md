@@ -13,9 +13,7 @@ Un form è definito tramite il tag `form` e contiene uno o più controlli con cu
 ```html
 
 <form>
-
     <!-- Campi del form -->
-
 </form>
 
 ```
@@ -57,11 +55,9 @@ Esempio completo:
 ```html
 
 <label for="nome">Nome</label>
-
 <input id="nome" type="text">
 
 <label for="email">Email</label>
-
 <input id="email" type="email">
 
 ```
@@ -73,15 +69,10 @@ La select consente all'utente di scegliere un valore da una lista predefinita.
 ```html
 
 <label for="paese">Paese</label>
-
 <select id="paese">
-
     <option>Italia</option>
-
     <option>Francia</option>
-
     <option>Germania</option>
-
 </select>
 
 ```
@@ -93,11 +84,8 @@ Le checkbox permettono di selezionare zero, una o più opzioni contemporaneament
 ```html
 
 <label>
-
     <input type="checkbox">
-
     Accetto i termini e le condizioni
-
 </label>
 
 ```
@@ -106,27 +94,18 @@ Esempio con più opzioni:
 ```html
 
 <label>
-
     <input type="checkbox">
-
     HTML
-
 </label>
 
 <label>
-
     <input type="checkbox">
-
     CSS
-
 </label>
 
 <label>
-
     <input type="checkbox">
-
     JavaScript
-
 </label>
 
 ```
@@ -136,27 +115,18 @@ I radio button permettono di selezionare una sola opzione tra quelle disponibili
 ```html
 
 <label>
-
     <input type="radio" name="livello">
-
     Principiante
-
 </label>
 
 <label>
-
     <input type="radio" name="livello">
-
     Intermedio
-
 </label>
 
 <label>
-
     <input type="radio" name="livello">
-
     Avanzato
-
 </label>
 
 ```
@@ -199,12 +169,11 @@ I pulsanti consentono all'utente di eseguire azioni all'interno della pagina o d
 ```html
 
 <button type="button">
-
     Clicca qui
-
 </button>
 
 ```
+
 In un form il pulsante di tipo `submit` viene normalmente utilizzato per inviare i dati inseriti.
 
 ## Attributi principali
@@ -212,7 +181,6 @@ Molti elementi dei form condividono alcuni attributi particolarmente importanti.
 
 ### id
 Identifica un elemento in modo univoco.
-
 ```html
 
 <input id="email">
@@ -221,7 +189,6 @@ Identifica un elemento in modo univoco.
 
 ### name
 Identifica il campo all'interno del form.
-
 ```html
 
 <input name="email">
@@ -244,7 +211,6 @@ Mostra un suggerimento all'interno del campo.
 
 ### value
 Definisce un valore predefinito.
-
 ```html
 
 <input value="Mario">
@@ -270,11 +236,8 @@ Disabilita l'interazione con l'elemento.
 ```html
 
 <input
-
     type="text"
-
     disabled
-
 >
 
 ```
@@ -282,7 +245,6 @@ Disabilita l'interazione con l'elemento.
 ## Validazione HTML base
 HTML mette a disposizione alcuni strumenti che consentono di verificare i dati inseriti dall'utente prima dell'invio del form.
 ### Campo obbligatorio
-
 ```html
 
 <input
@@ -309,7 +271,6 @@ HTML mette a disposizione alcuni strumenti che consentono di verificare i dati i
 ```
 
 ### Lunghezza minima
-
 ```html
 <input
 
@@ -335,6 +296,7 @@ HTML mette a disposizione alcuni strumenti che consentono di verificare i dati i
 >
 
 ```
+
 Questi controlli aiutano a ridurre gli errori di inserimento e migliorano l'esperienza dell'utente.
 È importante ricordare che la validazione effettuata dal browser non sostituisce quella lato server, che rimane sempre necessaria per garantire la correttezza e la sicurezza dei dati ricevuti.
 
@@ -342,47 +304,32 @@ Questi controlli aiutano a ridurre gli errori di inserimento e migliorano l'espe
 ```html
 
 <form>
-
     <label for="nome">Nome</label>
-
     <input id="nome" type="text" required>
-
     <label for="email">Email</label>
-
     <input id="email" type="email" required>
-
     <label for="paese">Paese</label>
-
     <select id="paese">
-
         <option>Italia</option>
-
         <option>Francia</option>
-
         <option>Germania</option>
-
     </select>
 
     <label>
-
         <input type="checkbox">
-
         Accetto i termini e le condizioni
-
     </label>
 
     <button type="submit">
-
         Invia
-
     </button>
-
 </form>
 
 ```
 
 ---
 ### Da ricordare
+
 
 
 

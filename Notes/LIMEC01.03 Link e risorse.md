@@ -85,21 +85,13 @@ Si consideri la seguente struttura:
 ```text
 
 sito/
-
 │
-
 ├── index.html
-
 ├── contatti.html
-
 │
-
 ├── immagini/
-
 │   └── logo.png
-
 │
-
 └── pagine/
 
     └── chi-siamo.html
@@ -136,6 +128,7 @@ I percorsi relativi sono utilizzati frequentemente nello sviluppo web e consento
 
 ---
 ### Da ricordare
+
 
 
 

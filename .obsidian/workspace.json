@@ -8,45 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "845a24cf98b35ff2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "README.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "README"
-            }
-          },
-          {
-            "id": "b5d8b095f4bbe49f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes/LIMEC01.11 Selettori.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "LIMEC01.11 Selettori"
-            }
-          },
-          {
             "id": "2ad8bfdcffc911a7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/LIMEC01.12 Selettori avanzati.md",
+                "file": "Notes/LIMEC01.16 Unità di misura.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LIMEC01.12 Selettori avanzati"
+              "title": "LIMEC01.16 Unità di misura"
             }
           },
           {
@@ -75,6 +47,34 @@
               },
               "icon": "lucide-file",
               "title": "LIMEC01.14 Box sizing"
+            }
+          },
+          {
+            "id": "c7581c4a189e02bc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/LIMEC01.15 Colori e tipografia.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LIMEC01.15 Colori e tipografia"
+            }
+          },
+          {
+            "id": "409834f4fd1257f1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/LIMEC01.16 Unità di misura.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LIMEC01.16 Unità di misura"
             }
           }
         ]
@@ -244,21 +244,27 @@
       "bases:Create new base": false
     }
   },
-  "active": "845a24cf98b35ff2",
+  "active": "2ad8bfdcffc911a7",
   "lastOpenFiles": [
-    "Notes/LIMEC01.03 Link e risorse.md",
-    "Notes/LIMEC01.01 - HTML.md",
-    "Notes/LIMEC01.07 Div e span.md",
+    "Notes/LIMEC01.15 Colori e tipografia.md",
     "Notes/LIMEC01.14 Box sizing.md",
     "Notes/LIMEC01.13 Box model.md",
     "Notes/LIMEC01.12 Selettori avanzati.md",
     "Notes/LIMEC01.11 Selettori.md",
+    "Notes/LIMEC01.10 GIT.md",
     "Notes/LIMEC01.09 CSS.md",
     "Notes/LIMEC01.08 Progetto.md",
-    "Notes/LIMEC01.10 GIT.md",
+    "Notes/LIMEC01.07 Div e span.md",
+    "Notes/LIMEC01.06 Semantic Tags.md",
+    "Notes/LIMEC01.05 Form.md",
+    "Notes/LIMEC01.04 Tabella.md",
+    "Notes/LIMEC01.03 Link e risorse.md",
+    "Notes/LIMEC01.02 Testi e contenuti.md",
+    "Notes/LIMEC01.01 - HTML.md",
     "Notes/LIMEC01 - Frontend.md",
+    "Notes/LIMEC01.16 Unità di misura.md",
+    "README.md",
     "Templates/Template Basic.md",
-    "Untitled",
-    "Notes/LIMEC01.04 Tabella.md"
+    "Untitled"
   ]
 }

@@ -35,7 +35,6 @@ footer
 ## Contenuti suggeriti
 
 ### Header
-
 Inserire:
 - Nome del sito
 - Slogan o breve descrizione
@@ -70,7 +69,6 @@ Inserire contenuti secondari come:
 
 ### Footer
 Inserire:
-
 - Nome autore
 - Email di contatto
 - Copyright
@@ -93,4 +91,3 @@ Aggiungere:
 
 
 ---
-# References

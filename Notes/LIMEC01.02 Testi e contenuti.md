@@ -12,9 +12,7 @@ I titoli permettono di organizzare il contenuto della pagina in sezioni e sottos
 ```html
 
 <h1>Titolo principale</h1>
-
 <h2>Sottosezione</h2>
-
 <h3>Sottosezione di secondo livello</h3>
 
 ```
@@ -26,13 +24,9 @@ Ad esempio:
 ```html
 
 <h1>Corso di Sviluppo Web</h1>
-
 <h2>HTML</h2>
-
 <h3>Struttura di una pagina</h3>
-
 <h3>Form e input</h3>
-
 <h2>CSS</h2>
 
 ```
@@ -43,7 +37,6 @@ Il tag `p` viene utilizzato per rappresentare un paragrafo di testo.
 ```html
 
 <p>Questo è un paragrafo.</p>
-
 <p>Questo è un altro paragrafo.</p>
 
 ```
@@ -52,7 +45,6 @@ Ogni paragrafo rappresenta una singola unità di contenuto. Separare il testo in
 ```html
 
 <p>HTML è il linguaggio utilizzato per strutturare le pagine web.</p>
-
 <p>CSS viene utilizzato per definire l'aspetto grafico delle pagine.</p>
 
 ```
@@ -105,13 +97,9 @@ Le liste non ordinate utilizzano il tag `ul` (unordered list) e mostrano gli ele
 ```html
 
 <ul>
-
     <li>HTML</li>
-
     <li>CSS</li>
-
     <li>JavaScript</li>
-
 </ul>
 
 ```
@@ -126,13 +114,9 @@ Le liste ordinate utilizzano il tag `ol` (ordered list) e numerano automaticamen
 ```html
 
 <ol>
-
     <li>Installare un editor</li>
-
     <li>Creare un file HTML</li>
-
     <li>Aprire il file nel browser</li>
-
 </ol>
 
 ```
@@ -147,23 +131,14 @@ Risultato:
 ```html
 
 <ul>
-
     <li>Frontend
-
         <ul>
-
             <li>HTML</li>
-
             <li>CSS</li>
-
             <li>JavaScript</li>
-
         </ul>
-
     </li>
-
     <li>Backend</li>
-
 </ul>
 
 ```
@@ -171,6 +146,7 @@ Le liste sono particolarmente utili per rappresentare passaggi operativi, menu d
 
 ---
 ### Da ricordare
+
 
 
 
