@@ -156,7 +156,6 @@ Una possibile regola pratica è:
 - `vw` e `vh` per sezioni che devono adattarsi alle dimensioni dello schermo.
 Non esiste una soluzione valida per ogni situazione; la scelta dipende dal tipo di layout che si desidera realizzare.
 
-
 ---
 ### Da ricordare
 

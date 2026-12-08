@@ -13,58 +13,44 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/LIMEC01.16 Unità di misura.md",
+                "file": "Notes/LIMEC01 - Frontend.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LIMEC01.16 Unità di misura"
+              "title": "LIMEC01 - Frontend"
             }
           },
           {
-            "id": "47648ef0ec0d0ae9",
+            "id": "1563bd206119fe1a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/LIMEC01.13 Box model.md",
+                "file": "Notes/LIMEC01.17 inline vs block.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LIMEC01.13 Box model"
+              "title": "LIMEC01.17 inline vs block"
             }
           },
           {
-            "id": "479a900d4dccc151",
+            "id": "9722b5c0b592ca0e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/LIMEC01.14 Box sizing.md",
+                "file": "Notes/LIMEC01.18 Flex box.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LIMEC01.14 Box sizing"
+              "title": "LIMEC01.18 Flex box"
             }
           },
           {
-            "id": "c7581c4a189e02bc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes/LIMEC01.15 Colori e tipografia.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "LIMEC01.15 Colori e tipografia"
-            }
-          },
-          {
-            "id": "409834f4fd1257f1",
+            "id": "f043df4b9f796863",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -75,9 +61,24 @@
               },
               "icon": "lucide-file",
               "title": "LIMEC01.16 Unità di misura"
+            }
+          },
+          {
+            "id": "add1031741e8664e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/LIMEC01.17 Elementi di responsive design.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LIMEC01.17 Elementi di responsive design"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -244,25 +245,29 @@
       "bases:Create new base": false
     }
   },
-  "active": "2ad8bfdcffc911a7",
+  "active": "add1031741e8664e",
   "lastOpenFiles": [
+    "Notes/LIMEC01.16 Unità di misura.md",
+    "Notes/LIMEC01.17 Elementi di responsive design.md",
+    "Notes/LIMEC01 - Frontend.md",
+    "Notes/LIMEC01.19 Grid.md",
+    "Notes/LIMEC01.18 Flex box.md",
+    "Notes/LIMEC01.17 inline vs block.md",
+    "Notes/LIMEC01.01 - HTML.md",
     "Notes/LIMEC01.15 Colori e tipografia.md",
     "Notes/LIMEC01.14 Box sizing.md",
     "Notes/LIMEC01.13 Box model.md",
+    "Notes/LIMEC01.06 Semantic Tags.md",
+    "Notes/LIMEC01.08 Progetto.md",
+    "Notes/LIMEC01.07 Div e span.md",
+    "Notes/LIMEC01.09 CSS.md",
+    "Notes/LIMEC01.05 Form.md",
+    "Notes/LIMEC01.03 Link e risorse.md",
+    "Notes/LIMEC01.02 Testi e contenuti.md",
     "Notes/LIMEC01.12 Selettori avanzati.md",
     "Notes/LIMEC01.11 Selettori.md",
     "Notes/LIMEC01.10 GIT.md",
-    "Notes/LIMEC01.09 CSS.md",
-    "Notes/LIMEC01.08 Progetto.md",
-    "Notes/LIMEC01.07 Div e span.md",
-    "Notes/LIMEC01.06 Semantic Tags.md",
-    "Notes/LIMEC01.05 Form.md",
     "Notes/LIMEC01.04 Tabella.md",
-    "Notes/LIMEC01.03 Link e risorse.md",
-    "Notes/LIMEC01.02 Testi e contenuti.md",
-    "Notes/LIMEC01.01 - HTML.md",
-    "Notes/LIMEC01 - Frontend.md",
-    "Notes/LIMEC01.16 Unità di misura.md",
     "README.md",
     "Templates/Template Basic.md",
     "Untitled"
