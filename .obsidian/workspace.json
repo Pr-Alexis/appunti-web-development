@@ -11,10 +11,14 @@
             "id": "2ad8bfdcffc911a7",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Notes/LIMEC01.09 CSS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LIMEC01.09 CSS"
             }
           },
           {
@@ -238,14 +242,15 @@
   },
   "active": "2ad8bfdcffc911a7",
   "lastOpenFiles": [
-    "Notes/LIMEC01 - Frontend.md",
-    "Notes/LIMEC01.09 CSS.md",
-    "Notes/LIMEC01.11 Selettori.md",
+    "Notes/LIMEC01.09.01 Colori.md",
     "Notes/LIMEC01.22 Progetto.md",
+    "Notes/LIMEC01.08 Progetto.md",
+    "Notes/LIMEC01.09 CSS.md",
+    "Notes/LIMEC01 - Frontend.md",
+    "Notes/LIMEC01.11 Selettori.md",
     "Notes/LIMEC01.01 - HTML.md",
     "Notes/LIMEC01.09.02 Font.md",
     "Notes/LIMEC01.18 Flex box.md",
-    "Notes/LIMEC01.09.01 Colori.md",
     "Notes/mozilla.md",
     "Files/01 - Progetto CSS dashboard.png",
     "Files",
@@ -258,7 +263,6 @@
     "Notes/LIMEC01.14 Box sizing.md",
     "Notes/LIMEC01.13 Box model.md",
     "Notes/LIMEC01.06 Semantic Tags.md",
-    "Notes/LIMEC01.08 Progetto.md",
     "Notes/LIMEC01.07 Div e span.md",
     "Notes/LIMEC01.05 Form.md",
     "Notes/LIMEC01.03 Link e risorse.md",
