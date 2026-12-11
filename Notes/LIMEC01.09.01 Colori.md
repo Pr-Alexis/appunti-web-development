@@ -14,32 +14,21 @@ CSS mette a disposizione diversi modi per definire i colori. I metodi più utili
 ## Colori predefiniti
 Alcuni colori possono essere indicati direttamente tramite il loro nome.
 ```css
-
 color: red;
-
 background-color: blue;
-
 border-color: green;
-
 ```
 
 Esempi comuni:
 ```css
 
 red
-
 blue
-
 green
-
 black
-
 white
-
 gray
-
 orange
-
 purple
 
 ```
@@ -85,7 +74,6 @@ rgba(rosso, verde, blu, alpha)
 Dove:
 ```text
 0   = completamente trasparente
-
 1   = completamente opaco
 ```
 
@@ -93,9 +81,7 @@ Dove:
 
 La notazione esadecimale è una delle più utilizzate nello sviluppo web. Sintassi:
 ```css
-
 #RRGGBB
-
 ```
 
 Ogni coppia di caratteri rappresenta una componente RGB.
@@ -105,9 +91,7 @@ Quando le coppie di valori sono uguali è possibile utilizzare una forma abbrevi
 
 ### Esempio
 ```css
-
 #FFFFFF
-
 ```
 
 può essere scritto come:
@@ -164,4 +148,4 @@ body {
 
 ---
 # References
-[Coloro picker](https://coolors.co/)
+[Color picker](https://coolors.co/)

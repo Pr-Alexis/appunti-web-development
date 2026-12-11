@@ -37,7 +37,6 @@ Alcune famiglie generiche molto utilizzate:
 - `fantasy`
 
 ## Dimensione del testo
-
 La proprietà `font-size` controlla la dimensione del testo.
 ```css
 
@@ -156,7 +155,6 @@ p {
 ```
 
 ## Decorazione del testo
-
 La proprietà `text-decoration` permette di modificare l'aspetto del testo.
 ### Testo sottolineato
 ```css
@@ -249,7 +247,6 @@ h1 {
 ```
 
 ## Proprietà shorthand
-
 È possibile definire più proprietà tipografiche tramite una singola dichiarazione.
 ```css
 

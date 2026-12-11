@@ -24,7 +24,6 @@ Per utilizzare Flexbox è necessario trasformare un elemento in un contenitore f
     <div>Elemento 1</div>
     <div>Elemento 2</div>
     <div>Elemento 3</div>
-
 </div>
 
 ```

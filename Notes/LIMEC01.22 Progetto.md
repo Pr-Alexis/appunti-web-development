@@ -45,7 +45,6 @@ Contenente almeno 4 collegamenti:
 - Impostazioni
 
 ### Sezione statistiche
-
 Visualizzare quattro card:
 - Utenti
 - Ordini
@@ -190,6 +189,8 @@ Aggiungere un'icona o un'immagine profilo.
 
 ### Extra 3
 Migliorare il layout mobile.
+
+
 
 ---
 
