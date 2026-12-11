@@ -1,13 +1,12 @@
 202612111612
 
-Status:
-Tags:
+Status: complete
+Tags: [[LIMEC01.21 Finishing touches]]
 
 
 # Immagini di sfondo
 
 CSS permette di utilizzare immagini come sfondo degli elementi HTML. Questa tecnica viene spesso utilizzata per:
-
 - Hero section
 - Landing page
 - Banner
@@ -16,7 +15,6 @@ CSS permette di utilizzare immagini come sfondo degli elementi HTML. Questa tecn
 - Sezioni decorative
 
 ## Proprietà background-image
-
 La proprietà `background-image` permette di specificare un'immagine di sfondo.
 ```css
 .hero {
@@ -28,7 +26,6 @@ L'immagine verrà utilizzata come sfondo dell'elemento.
 
 ## Dimensioni dell'elemento
 Per visualizzare correttamente lo sfondo è necessario che l'elemento abbia delle dimensioni.
-
 ```css
 .hero {
     height: 400px;
@@ -38,19 +35,16 @@ Per visualizzare correttamente lo sfondo è necessario che l'elemento abbia dell
 
 ## Ripetizione dell'immagine
 Per impostazione predefinita l'immagine viene ripetuta.
-
 ```css
 background-repeat: repeat;
 ```
 
 Per evitare la ripetizione:
-
 ```css
 background-repeat: no-repeat;
 ```
 
 ## Posizione dell'immagine
-
 La proprietà `background-position` controlla la posizione dell'immagine.
 
 ### Centrata
@@ -95,7 +89,6 @@ background-size: contain;
 L'intera immagine viene mostrata senza ritagli. Potrebbero però rimanere spazi vuoti.
 
 ## Esempio completo
-
 ```css
 .hero {
     height: 500px;
@@ -108,7 +101,6 @@ L'intera immagine viene mostrata senza ritagli. Potrebbero però rimanere spazi 
 ```
 
 ## Hero section
-
 Una delle applicazioni più comuni consiste nella creazione di una hero section.
 
 ### HTML
@@ -174,6 +166,12 @@ Per migliorare la leggibilità del testo è possibile sovrapporre un gradiente s
 | `background-size` | Ridimensiona l'immagine |
 | `cover` | Copre tutto il contenitore |
 | `contain` | Mostra tutta l'immagine |
+
+
+---
+### Da ricordare
+
+
 
 
 

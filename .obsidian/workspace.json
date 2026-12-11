@@ -51,29 +51,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/LIMEC01.21 Finishing touches.md",
+                "file": "Notes/LIMEC01.01 - HTML.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LIMEC01.21 Finishing touches"
+              "title": "LIMEC01.01 - HTML"
             }
           },
           {
-            "id": "384c93d571fa037e",
+            "id": "fcd4156043198929",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/LIMEC01.09 CSS.md",
+                "file": "Notes/LIMEC01.01.01 Struttura del documento.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LIMEC01.09 CSS"
+              "title": "LIMEC01.01.01 Struttura del documento"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -240,16 +241,20 @@
       "bases:Create new base": false
     }
   },
-  "active": "2ad8bfdcffc911a7",
+  "active": "fcd4156043198929",
   "lastOpenFiles": [
-    "Notes/LIMEC01.09 CSS.md",
-    "Notes/LIMEC01.15 Tipografia.md",
     "Notes/LIMEC01.01 - HTML.md",
-    "Notes/LIMEC01.16 Unità di misura.md",
+    "Notes/LIMEC01.01.01 Struttura del documento.md",
+    "Notes/LIMEC01.02 Testi e contenuti.md",
     "Notes/LIMEC01.21.01 Background image.md",
-    "Files/Pasted image 20261211161211.png",
-    "Notes/LIMEC01.21 Finishing touches.md",
+    "Notes/LIMEC01 - Frontend.md",
+    "Notes/LIMEC01.03 Link e risorse.md",
     "Notes/LIMEC01.22 Progetto.md",
+    "Notes/LIMEC01.09 CSS.md",
+    "Notes/LIMEC01.21 Finishing touches.md",
+    "Notes/LIMEC01.15 Tipografia.md",
+    "Notes/LIMEC01.16 Unità di misura.md",
+    "Files/Pasted image 20261211161211.png",
     "Notes/LIMEC01.20 Elementi di responsive design.md",
     "Notes/LIMEC01.18 Flex box.md",
     "Notes/LIMEC01.19 Grid.md",
@@ -262,14 +267,11 @@
     "Notes/LIMEC01.09.01 Colori.md",
     "Notes/LIMEC01.10 GIT.md",
     "Notes/LIMEC01.08 Progetto.md",
-    "Notes/LIMEC01 - Frontend.md",
     "Notes/mozilla.md",
     "Files/01 - Progetto CSS dashboard.png",
     "Files",
     "Notes/LIMEC01.06 Semantic Tags.md",
     "Notes/LIMEC01.07 Div e span.md",
-    "Notes/LIMEC01.05 Form.md",
-    "Notes/LIMEC01.03 Link e risorse.md",
     "Untitled"
   ]
 }
